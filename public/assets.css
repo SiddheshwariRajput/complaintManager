@@ -1,0 +1,280 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7f6;
+    color: #24332d;
+}
+
+.topbar {
+    background: #174f3d;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+nav span {
+    color: white;
+}
+
+button, .primary {
+    border: none;
+    padding: 12px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.primary {
+    background: #16845e;
+    color: white;
+}
+
+.primary:hover {
+    background: #106546;
+}
+
+.ghost {
+    background: white;
+    color: #174f3d;
+}
+
+.buttonlink {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.hero {
+    padding: 70px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #174f3d;
+}
+
+.hero p {
+    line-height: 1.7;
+    color: #66756e;
+}
+
+.hero-card, .panel, .stats article {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+.portal {
+    padding: 45px 8%;
+    background: #eaf2ed;
+}
+
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.stats small, .stats strong {
+    display: block;
+}
+
+.stats strong {
+    font-size: 30px;
+    color: #16845e;
+    margin-top: 10px;
+}
+
+.panel {
+    margin-top: 20px;
+}
+
+.panel select {
+    max-width: 200px;
+    margin-bottom: 15px;
+}
+
+.complaint-row {
+    padding: 18px 0;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.complaint-row h4 {
+    margin: 0 0 8px;
+}
+
+.complaint-row p {
+    color: #718078;
+}
+
+.pill {
+    background: #dff4e8;
+    color: #14734e;
+    padding: 7px 12px;
+    border-radius: 20px;
+    height: fit-content;
+    font-size: 12px;
+}
+
+.admin {
+    border: 2px solid #16845e;
+}
+
+.admin-item {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr auto;
+    gap: 12px;
+    padding: 18px 0;
+    border-bottom: 1px solid #ddd;
+    align-items: center;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd8d1;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+textarea {
+    min-height: 120px;
+}
+
+form {
+    display: grid;
+    gap: 15px;
+}
+
+label {
+    display: grid;
+    gap: 7px;
+}
+
+.how {
+    padding: 50px 8%;
+    background: white;
+    text-align: center;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.steps article {
+    padding: 25px;
+    background: #f0f7f2;
+    border-radius: 10px;
+}
+
+footer {
+    padding: 25px;
+    background: #174f3d;
+    color: white;
+    text-align: center;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: #0009;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.modal-card {
+    position: relative;
+    background: white;
+    width: min(100%, 450px);
+    padding: 30px;
+    border-radius: 12px;
+    max-height: 90vh;
+    overflow: auto;
+}
+
+.close {
+    position: absolute;
+    right: 12px;
+    top: 10px;
+    font-size: 24px;
+    background: transparent;
+}
+
+.toast {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #174f3d;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 8px;
+}
+
+.toast.show {
+    display: block;
+}
+
+@media(max-width: 750px) {
+    .hero, .steps {
+        grid-template-columns: 1fr;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-item {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .portal {
+        padding: 30px 5%;
+    }
+}
